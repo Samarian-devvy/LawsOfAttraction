@@ -1,0 +1,21 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="lawsofattractionjasmine"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Laws of Attraction"
+description='''
+Will add Lodestar as a playable alien in Alien Evo
+'''
+
+[[dependencies.lawsofattractionjasmine]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.5.5,)"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Samarian"
+    ],
+    "environment": "*",
+    "id": "lawsofattractionjasmine",
+    "version": "1.0.0",
+    "name": "Laws of Attraction",
+    "description": "Will add Lodestar as a playable alien in Alien Evo",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

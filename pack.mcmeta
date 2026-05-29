@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "lawsofattractionjasmine",
+        "pack_format": 15,
+        "description": "Will add Lodestar as a playable alien in Alien Evo",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
